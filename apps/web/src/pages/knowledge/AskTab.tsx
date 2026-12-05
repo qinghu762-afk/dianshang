@@ -91,7 +91,7 @@ export default function AskTab({
               <Switch checked={generate} onChange={setGenerate} disabled={busy} />
               <Text style={{ fontSize: 12 }}>生成回答</Text>
               <Tooltip title="只检索更快且零成本；生成回答会调用 LLM">
-                <QuestionCircleOutlined style={{ color: "rgba(0,0,0,0.45)", fontSize: 12 }} />
+                <QuestionCircleOutlined style={{ color: "var(--wb-text-3)", fontSize: 12 }} />
               </Tooltip>
             </Space>
             <Button type="primary" icon={<SendOutlined />} loading={busy} onClick={ask}>

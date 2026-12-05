@@ -47,7 +47,7 @@ const DEPT_COLORS: Record<string, string> = {
 const TONE_COLORS: Record<string, string> = {
   danger: "#cf1322",
   warn: "#d46b08",
-  normal: "#1f2d3d",
+  normal: "var(--wb-text)",
 };
 
 function formatValue(metric: DeptMetric) {
@@ -153,7 +153,7 @@ export default function P0Company({ onNavigate }: { onNavigate?: (key: string) =
                       <Statistic
                         title={<span style={{ fontSize: 11.5 }}>{metric.label}</span>}
                         value={formatValue(metric)}
-                        suffix={<span style={{ fontSize: 11, color: "#8c96a3" }}>{metric.unit}</span>}
+                        suffix={<span style={{ fontSize: 11, color: "var(--wb-text-3)" }}>{metric.unit}</span>}
                         valueStyle={{
                           fontSize: 18,
                           fontWeight: 600,

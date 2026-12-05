@@ -15,8 +15,8 @@ const { Text } = Typography;
 export function AppearanceButton() {
   const [open, setOpen] = useState(false);
   const { theme } = useAppearance();
-  // 按钮描边跟随当前主题：切到深色后还是个浅色小方块会显得没生效
-  const active = theme !== "classic";
+  // 按钮描边跟随当前主题：切到非默认主题时给一点强调
+  const active = theme !== "tech-dark";
   return (
     <>
       <Tooltip title="外观：主题 / 密度 / 宽度">

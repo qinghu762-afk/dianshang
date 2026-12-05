@@ -29,6 +29,12 @@ export type Appearance = {
 
 export const THEMES: { key: ThemeKey; label: string; desc: string; swatch: string[] }[] = [
   {
+    key: "tech-dark",
+    label: "科技深色",
+    desc: "深空底 + 冷光强调色，适合盯盘与演示",
+    swatch: ["#0a1524", "#13223a", "#4c8dff"],
+  },
+  {
     key: "classic",
     label: "经典浅色",
     desc: "系统原本的样子，蓝白商务风",
@@ -39,12 +45,6 @@ export const THEMES: { key: ThemeKey; label: string; desc: string; swatch: strin
     label: "科技浅色",
     desc: "浅底 + 网格底纹 + 玻璃卡片，白天也够科技",
     swatch: ["#f7faff", "#e3edff", "#2b6cff"],
-  },
-  {
-    key: "tech-dark",
-    label: "科技深色",
-    desc: "深空底 + 冷光强调色，适合盯盘与演示",
-    swatch: ["#0a1524", "#13223a", "#4c8dff"],
   },
 ];
 
@@ -60,9 +60,9 @@ export const WIDTHS: { key: ContentWidth; label: string; hint: string }[] = [
   { key: "boxed", label: "居中", hint: "最宽 1280px，阅读更聚焦" },
 ];
 
-const STORAGE_KEY = "wh.appearance.v1";
+const STORAGE_KEY = "wh.appearance.v2";
 
-const DEFAULTS: Appearance = { theme: "classic", density: "normal", width: "full", texture: true };
+const DEFAULTS: Appearance = { theme: "tech-dark", density: "normal", width: "full", texture: true };
 
 const WIDTH_MAX: Record<ContentWidth, string> = { full: "none", wide: "1560px", boxed: "1280px" };
 

@@ -276,7 +276,7 @@ export default function P2Replenishment() {
                   <Text type="danger">已断货</Text>
                 ) : (
                   // 颜色跟着等级走，不按绝对天数：14 天对快消是红线，对慢销未必
-                  <Text style={{ color: row.level === "red" ? "#cf1322" : row.level === "yellow" ? "#d46b08" : "#1f1f1f" }}>
+                  <Text style={{ color: row.level === "red" ? "#cf1322" : row.level === "yellow" ? "#d46b08" : "var(--wb-text)" }}>
                     {value.toFixed(1)} 天
                   </Text>
                 ),

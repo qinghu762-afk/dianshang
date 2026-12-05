@@ -45,7 +45,7 @@ export default function PageHelp({
       ) : (
         <Space direction="vertical">
           <span>这一页还没写说明。</span>
-          <span style={{ color: "#8c8c8c", fontSize: 12 }}>
+          <span style={{ color: "var(--wb-text-3)", fontSize: 12 }}>
             说明由 help/content.ts 统一维护，补一条 key 为 <code>{pageKey}</code> 的条目即可出现在这里。
           </span>
         </Space>

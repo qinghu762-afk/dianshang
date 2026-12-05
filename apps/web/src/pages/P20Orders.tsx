@@ -319,7 +319,7 @@ export default function P20Orders() {
           dataIndex: "qty_open",
           width: 68,
           align: "right",
-          render: (v: number) => <span style={{ color: v > 0 ? "#d46b08" : "#8c8c8c" }}>{v}</span>,
+          render: (v: number) => <span style={{ color: v > 0 ? "#d46b08" : "var(--wb-text-3)" }}>{v}</span>,
         },
         {
           title: "计划（下单 → 预定到仓 → 预定可售）",

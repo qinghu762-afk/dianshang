@@ -265,7 +265,7 @@ export default function P3Discrepancy() {
                   <Text type="secondary">0</Text>
                 ) : (
                   // 短缺用红、盘盈用蓝：差异不是涨跌，红绿二元会让人误读成行情
-                  <Text style={{ color: value < 0 ? "#cf1322" : "#1f5fbf" }}>
+                  <Text style={{ color: value < 0 ? "#cf1322" : "var(--wb-accent)" }}>
                     {value > 0 ? `+${value}` : value}
                   </Text>
                 ),

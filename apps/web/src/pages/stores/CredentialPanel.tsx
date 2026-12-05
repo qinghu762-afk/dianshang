@@ -175,7 +175,7 @@ export function CredentialPanel({
           return (
             <div
               key={row.platform}
-              style={{ borderBottom: "1px solid rgba(5,5,5,0.06)", paddingBottom: 10 }}
+              style={{ borderBottom: "1px solid var(--wb-border)", paddingBottom: 10 }}
             >
               <Space wrap size={6}>
                 <Text strong>{row.label}</Text>

@@ -133,7 +133,7 @@ export default function GlobalSearch({
           size="large"
           autoFocus
           variant="borderless"
-          prefix={<SearchOutlined style={{ color: "#8c8c8c" }} />}
+          prefix={<SearchOutlined style={{ color: "var(--wb-text-3)" }} />}
           placeholder="搜页面、功能或术语，例如「覆盖天数」「转可售」「审批」"
           value={query}
           onChange={(event) => setQuery(event.target.value)}

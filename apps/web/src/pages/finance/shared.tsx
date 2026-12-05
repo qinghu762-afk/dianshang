@@ -175,7 +175,7 @@ export function BasisNote({ children }: { children: ReactNode }) {
       type="info"
       showIcon={false}
       className="basis-note"
-      style={{ marginTop: 12, background: "rgba(31,95,191,0.04)", border: "none" }}
+      style={{ marginTop: 12, background: "var(--wb-accent-soft)", border: "none" }}
       message={
         <Text type="secondary" style={{ fontSize: 12 }}>
           {children}

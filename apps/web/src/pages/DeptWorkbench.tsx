@@ -397,7 +397,7 @@ export default function DeptWorkbench({
             </Title>
             <Tag bordered={false}>{profile.display_name}</Tag>
           </Space>
-          <Paragraph style={{ margin: "8px 0 0", color: "#5b6b7f", maxWidth: 780 }}>
+          <Paragraph style={{ margin: "8px 0 0", color: "var(--wb-text-2)", maxWidth: 780 }}>
             {DEPT_GREETING[dept.code] || dept.description}
           </Paragraph>
         </div>

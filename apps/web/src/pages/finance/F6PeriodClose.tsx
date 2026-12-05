@@ -88,8 +88,8 @@ export default function F6PeriodClose() {
                           cursor: "pointer",
                           padding: "10px 12px",
                           borderRadius: 8,
-                          border: `1px solid ${selected ? "#1f5fbf" : "rgba(0,0,0,0.06)"}`,
-                          background: selected ? "rgba(31,95,191,0.05)" : "transparent",
+                          border: `1px solid ${selected ? "var(--wb-accent)" : "var(--wb-border)"}`,
+                          background: selected ? "var(--wb-accent-soft)" : "transparent",
                         }}
                       >
                         <Space size={8} style={{ justifyContent: "space-between", width: "100%" }}>

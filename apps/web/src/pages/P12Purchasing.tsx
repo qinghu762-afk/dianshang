@@ -416,7 +416,7 @@ export default function P12Purchasing() {
                   ) : null}
                 </Space>
                 {block.tradeoff ? (
-                  <div style={{ fontSize: 11, color: "#8c8c8c", marginTop: 2 }}>{block.tradeoff}</div>
+                  <div style={{ fontSize: 11, color: "var(--wb-text-3)", marginTop: 2 }}>{block.tradeoff}</div>
                 ) : null}
               </div>
             );
@@ -476,7 +476,7 @@ export default function P12Purchasing() {
           ];
           return (
             <div style={{ padding: "4px 8px 8px", maxWidth: 880 }}>
-              <div style={{ fontSize: 11.5, color: "#8c8c8c", marginBottom: 6 }}>
+              <div style={{ fontSize: 11.5, color: "var(--wb-text-3)", marginBottom: 6 }}>
                 报价口径：{block.basis.rule}
                 <span style={{ marginLeft: 8 }}>
                   基准 {block.basis.as_of} · {block.basis.qty} 件 · {block.basis.currency}

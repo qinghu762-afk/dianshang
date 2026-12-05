@@ -135,7 +135,7 @@ export default function P18Help({ onNavigate }: { onNavigate?: (key: string) => 
           <Card size="small" styles={{ body: { padding: 10 } }} className="help-catalog">
             <Input
               allowClear
-              prefix={<SearchOutlined style={{ color: "#8c8c8c" }} />}
+              prefix={<SearchOutlined style={{ color: "var(--wb-text-3)" }} />}
               placeholder="搜页面或功能"
               value={query}
               onChange={(event) => setQuery(event.target.value)}
@@ -230,7 +230,7 @@ export default function P18Help({ onNavigate }: { onNavigate?: (key: string) => 
                           <Text strong style={{ fontSize: 13 }}>
                             {item.question}
                           </Text>
-                          <Paragraph style={{ margin: "4px 0 0", fontSize: 13, lineHeight: 1.8, color: "#595959" }}>
+                          <Paragraph style={{ margin: "4px 0 0", fontSize: 13, lineHeight: 1.8, color: "var(--wb-text-2)" }}>
                             {item.answer}
                           </Paragraph>
                           {item.page ? (

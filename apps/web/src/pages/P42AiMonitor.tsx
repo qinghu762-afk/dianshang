@@ -720,7 +720,7 @@ export function P42AiMonitor() {
                   align: "right",
                   render: (value: number, row) =>
                     row.calls ? (
-                      <Text style={{ fontSize: 12, color: value < 0.95 ? "#cf1322" : "#1f1f1f" }}>{fmtPct(value)}</Text>
+                      <Text style={{ fontSize: 12, color: value < 0.95 ? "#cf1322" : "var(--wb-text)" }}>{fmtPct(value)}</Text>
                     ) : (
                       "—"
                     ),
